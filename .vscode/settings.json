@@ -1,0 +1,14 @@
+{
+    "files.exclude": {
+        "**/flutter/**": true
+    },
+    "search.exclude": {
+        "**/flutter/**": true
+    },
+    "java.project.importOnFirstTimeStartup": "automatic",
+    "java.import.exclusions": [
+        "**/flutter/**"
+    ],
+    "gradle.nestedProjects": false,
+    "gradle.autoDetect": "off"
+}
